@@ -1,0 +1,9 @@
+*{
+    box-sizing: border-box;
+    margin: 0 auto;
+}
+
+.topicButton{
+    width: clamp(100px, 30vw, 500px);
+    height: 35px;
+}
